@@ -15,10 +15,8 @@ Recently, I have been exploring AI-powered applications and shipping ideas quick
 
 ## Current Projects
 
-- [ai-bridge](https://github.com/xiao2shiqi/ai-bridge) - unified config bridge for AI coding tools — maintain one `.ai/` directory, sync to Claude Code, Codex, and more.
-- [visual-nce](https://github.com/xiao2shiqi/visual-nce) - visual representation learning project for contrastive objectives and embeddings.
-- [calorie-credit](https://github.com/xiao2shiqi/calorie-credit) - product concept and tooling around calorie tracking, scoring, and behavior incentives.
-- [iNote2Obsidian](https://github.com/xiao2shiqi/iNote2Obsidian) - iNote export/import workflow and conversion tools for Obsidian.
+- [visual-nce](https://github.com/xiao2shiqi/visual-nce) - an immersive, AI-illustrated audio-visual learning app for *New Concept English* (NCE 1–4), built with Vue + Cloudflare Workers & R2.
+- [xiao2shiqi.github.io](https://github.com/xiao2shiqi/xiao2shiqi.github.io) - my personal blog for engineering, architecture, and AI coding workflows (Hugo).
 
 ## Latest Blog Posts
 
@@ -31,4 +29,4 @@ Recently, I have been exploring AI-powered applications and shipping ideas quick
 ## Online Links
 
 - [nce.xiao27.com](https://nce.xiao27.com/) - My interactive English learning website.
-- [blog.xiao27.com/en](https://blog.xiao27.com/en/) - My English blog for engineering and product notes.
+- [blog.xiao27.com](https://blog.xiao27.com/) - My blog for engineering and product notes ([English](https://blog.xiao27.com/en/)).

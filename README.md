@@ -20,14 +20,14 @@ Currently focused on **Enterprise AI Engineering** — designing multi-repo **Ag
 
 ## Latest Blog Posts
 
-- [A Practical AI Coding Workflow: From Matt Pocock's 6-Step Main Flow to Multi-Microservice Production](https://blog.xiao27.com/en/posts/enterprise-ai-native-engineering-workflow/)
-- [Architecture Isn't a Buzzword — It's What Determines How Long Your Code Survives](https://blog.xiao27.com/en/posts/clean-architecture-basics/)
-- [Code Is a Byproduct: In the AI Coding Era, the Real Source Code Has Changed](https://blog.xiao27.com/en/posts/spec-is-the-new-source-code/)
-- [USB-C for AI: A Complete Practical Breakdown of the MCP Protocol](https://blog.xiao27.com/en/posts/mcp-usb-c-protocol-complete-guide/)
-- [Use Codex Like OpenAI Engineers: A Prompt Workflow You Can Copy Today](https://blog.xiao27.com/en/posts/openai-codex-prompt-workflow/)
+- [A Practical AI Coding Workflow: From Matt Pocock's 6-Step Main Flow to Multi-Microservice Production](https://xiao2shiqi.github.io/en/posts/enterprise-ai-native-engineering-workflow/)
+- [Architecture Isn't a Buzzword — It's What Determines How Long Your Code Survives](https://xiao2shiqi.github.io/en/posts/clean-architecture-basics/)
+- [Code Is a Byproduct: In the AI Coding Era, the Real Source Code Has Changed](https://xiao2shiqi.github.io/en/posts/spec-is-the-new-source-code/)
+- [USB-C for AI: A Complete Practical Breakdown of the MCP Protocol](https://xiao2shiqi.github.io/en/posts/mcp-usb-c-protocol-complete-guide/)
+- [Use Codex Like OpenAI Engineers: A Prompt Workflow You Can Copy Today](https://xiao2shiqi.github.io/en/posts/openai-codex-prompt-workflow/)
 
 ## Online Links
 
-- [blog.xiao27.com](https://blog.xiao27.com/) - Engineering blog on B2B architecture & enterprise AI engineering ([English](https://blog.xiao27.com/en/)).
-- [nce.xiao27.com](https://nce.xiao27.com/) - Archived side project for interactive English learning.
+- [xiao2shiqi.github.io](https://xiao2shiqi.github.io/) - Engineering blog on B2B architecture & enterprise AI engineering ([English](https://xiao2shiqi.github.io/en/)).
+- [Visual NCE](https://visual-nce.xiaobin-phoenix.workers.dev/) - Archived side project for interactive English learning.
 - **Connect**: Open to peer-to-peer technical discussions on enterprise AI engineering, Agent Harness patterns, and complex B2B architecture — [X (@xiao2shiqi)](https://x.com/xiao2shiqi).
